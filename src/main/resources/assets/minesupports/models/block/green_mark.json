@@ -1,0 +1,1 @@
+{"render_type": "minecraft:cutout", "ambientocclusion": false, "textures": {"mark": "minesupports:block/green_mark", "particle": "minesupports:block/green_mark"}, "elements": [{"from": [0, 0.1, 0], "to": [16, 0.1, 16], "faces": {"up": {"texture": "#mark"}, "down": {"texture": "#mark"}}}]}

@@ -1,0 +1,1 @@
+{"parent": "minecraft:block/cube", "textures": {"up": "minesupports:block/hazard_inner", "particle": "minesupports:block/hazard_side", "north": "minesupports:block/hazard_side", "south": "minesupports:block/worn_concrete", "east": "minesupports:block/worn_concrete", "west": "minesupports:block/hazard_side", "down": "minesupports:block/worn_concrete"}}

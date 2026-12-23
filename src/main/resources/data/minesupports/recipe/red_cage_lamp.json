@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shapeless", "category": "building", "ingredients": [{"item": "minesupports:cage_lamp"}, {"item": "minecraft:red_dye"}], "result": {"id": "minesupports:red_cage_lamp", "count": 1}}

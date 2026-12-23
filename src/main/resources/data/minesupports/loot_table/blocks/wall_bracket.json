@@ -1,0 +1,1 @@
+{"type": "minecraft:block", "pools": [{"rolls": 1, "entries": [{"type": "minecraft:item", "name": "minesupports:wall_bracket"}], "conditions": [{"condition": "minecraft:survives_explosion"}]}]}

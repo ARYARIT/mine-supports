@@ -1,0 +1,7 @@
+{
+  "parent": "minesupports:block/support_arm",
+  "textures": {
+    "side": "minecraft:block/stripped_cherry_log",
+    "end": "minecraft:block/stripped_cherry_log_top"
+  }
+}

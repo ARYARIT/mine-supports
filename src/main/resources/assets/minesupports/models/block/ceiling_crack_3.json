@@ -1,0 +1,27 @@
+{
+  "render_type": "minecraft:cutout",
+  "ambientocclusion": false,
+  "textures": {
+    "crack": "minesupports:block/ceiling_crack_3",
+    "particle": "minesupports:block/ceiling_crack_3"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        15.9,
+        0
+      ],
+      "to": [
+        16,
+        15.9,
+        16
+      ],
+      "faces": {
+        "down": {
+          "texture": "#crack"
+        }
+      }
+    }
+  ]
+}

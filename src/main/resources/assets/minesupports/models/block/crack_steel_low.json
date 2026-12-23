@@ -1,0 +1,72 @@
+{
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "#crack"
+  },
+  "elements": [
+    {
+      "from": [
+        4,
+        0,
+        3.95
+      ],
+      "to": [
+        12,
+        8,
+        12.05
+      ],
+      "faces": {
+        "north": {
+          "texture": "#crack",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#crack",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.95,
+        0,
+        6
+      ],
+      "to": [
+        9.05,
+        8,
+        10
+      ],
+      "faces": {
+        "east": {
+          "texture": "#crack",
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#crack",
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

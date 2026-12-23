@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "T",
+    "N"
+  ],
+  "key": {
+    "T": {
+      "item": "minecraft:torch"
+    },
+    "N": {
+      "item": "minecraft:iron_nugget"
+    }
+  },
+  "result": {
+    "id": "minesupports:torch_bracket",
+    "count": 1
+  }
+}

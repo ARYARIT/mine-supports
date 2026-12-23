@@ -1,0 +1,7 @@
+{
+  "parent": "minesupports:block/crack_high",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "crack": "minesupports:block/crack_warped_1"
+  }
+}

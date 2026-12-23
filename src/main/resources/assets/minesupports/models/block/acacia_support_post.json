@@ -1,0 +1,7 @@
+{
+  "parent": "minesupports:block/support_post",
+  "textures": {
+    "side": "minecraft:block/stripped_acacia_log",
+    "end": "minecraft:block/stripped_acacia_log_top"
+  }
+}

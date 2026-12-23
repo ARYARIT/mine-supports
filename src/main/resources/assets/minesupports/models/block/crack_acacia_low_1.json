@@ -1,0 +1,7 @@
+{
+  "parent": "minesupports:block/crack_low",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "crack": "minesupports:block/crack_acacia_1"
+  }
+}

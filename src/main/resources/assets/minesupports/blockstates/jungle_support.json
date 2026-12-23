@@ -1,0 +1,241 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "post": "true"
+      },
+      "apply": {
+        "model": "minesupports:block/jungle_support_post"
+      }
+    },
+    {
+      "when": {
+        "post": "false"
+      },
+      "apply": {
+        "model": "minesupports:block/jungle_support_joint"
+      }
+    },
+    {
+      "when": {
+        "north": "true"
+      },
+      "apply": {
+        "model": "minesupports:block/jungle_support_arm"
+      }
+    },
+    {
+      "when": {
+        "east": "true"
+      },
+      "apply": {
+        "model": "minesupports:block/jungle_support_arm",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true"
+      },
+      "apply": {
+        "model": "minesupports:block/jungle_support_arm",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true"
+      },
+      "apply": {
+        "model": "minesupports:block/jungle_support_arm",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "crack": "1",
+        "spot": "low",
+        "post": "true"
+      },
+      "apply": {
+        "model": "minesupports:block/crack_jungle_low_1"
+      }
+    },
+    {
+      "when": {
+        "crack": "1",
+        "spot": "high"
+      },
+      "apply": {
+        "model": "minesupports:block/crack_jungle_high_1"
+      }
+    },
+    {
+      "when": {
+        "crack": "1",
+        "spot": "north",
+        "north": "true"
+      },
+      "apply": {
+        "model": "minesupports:block/crack_jungle_arm_1"
+      }
+    },
+    {
+      "when": {
+        "crack": "1",
+        "spot": "east",
+        "east": "true"
+      },
+      "apply": {
+        "model": "minesupports:block/crack_jungle_arm_1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "crack": "1",
+        "spot": "south",
+        "south": "true"
+      },
+      "apply": {
+        "model": "minesupports:block/crack_jungle_arm_1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "crack": "1",
+        "spot": "west",
+        "west": "true"
+      },
+      "apply": {
+        "model": "minesupports:block/crack_jungle_arm_1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "crack": "2",
+        "spot": "low",
+        "post": "true"
+      },
+      "apply": {
+        "model": "minesupports:block/crack_jungle_low_2"
+      }
+    },
+    {
+      "when": {
+        "crack": "2",
+        "spot": "high"
+      },
+      "apply": {
+        "model": "minesupports:block/crack_jungle_high_2"
+      }
+    },
+    {
+      "when": {
+        "crack": "2",
+        "spot": "north",
+        "north": "true"
+      },
+      "apply": {
+        "model": "minesupports:block/crack_jungle_arm_2"
+      }
+    },
+    {
+      "when": {
+        "crack": "2",
+        "spot": "east",
+        "east": "true"
+      },
+      "apply": {
+        "model": "minesupports:block/crack_jungle_arm_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "crack": "2",
+        "spot": "south",
+        "south": "true"
+      },
+      "apply": {
+        "model": "minesupports:block/crack_jungle_arm_2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "crack": "2",
+        "spot": "west",
+        "west": "true"
+      },
+      "apply": {
+        "model": "minesupports:block/crack_jungle_arm_2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "crack": "3",
+        "spot": "low",
+        "post": "true"
+      },
+      "apply": {
+        "model": "minesupports:block/crack_jungle_low_3"
+      }
+    },
+    {
+      "when": {
+        "crack": "3",
+        "spot": "high"
+      },
+      "apply": {
+        "model": "minesupports:block/crack_jungle_high_3"
+      }
+    },
+    {
+      "when": {
+        "crack": "3",
+        "spot": "north",
+        "north": "true"
+      },
+      "apply": {
+        "model": "minesupports:block/crack_jungle_arm_3"
+      }
+    },
+    {
+      "when": {
+        "crack": "3",
+        "spot": "east",
+        "east": "true"
+      },
+      "apply": {
+        "model": "minesupports:block/crack_jungle_arm_3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "crack": "3",
+        "spot": "south",
+        "south": "true"
+      },
+      "apply": {
+        "model": "minesupports:block/crack_jungle_arm_3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "crack": "3",
+        "spot": "west",
+        "west": "true"
+      },
+      "apply": {
+        "model": "minesupports:block/crack_jungle_arm_3",
+        "y": 270
+      }
+    }
+  ]
+}

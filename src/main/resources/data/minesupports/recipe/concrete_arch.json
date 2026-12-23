@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX",
+    "X X"
+  ],
+  "key": {
+    "X": {
+      "item": "minesupports:reinforced_concrete"
+    }
+  },
+  "result": {
+    "id": "minesupports:concrete_arch",
+    "count": 6
+  }
+}

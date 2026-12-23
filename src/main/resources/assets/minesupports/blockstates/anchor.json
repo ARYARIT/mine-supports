@@ -1,0 +1,1 @@
+{"variants": {"facing=west": {"model": "minesupports:block/anchor"}, "facing=north": {"model": "minesupports:block/anchor", "y": 90}, "facing=east": {"model": "minesupports:block/anchor", "y": 180}, "facing=south": {"model": "minesupports:block/anchor", "y": 270}}}

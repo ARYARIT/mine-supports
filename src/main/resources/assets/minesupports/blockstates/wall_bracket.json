@@ -1,0 +1,1 @@
+{"variants": {"facing=west": {"model": "minesupports:block/wall_bracket"}, "facing=north": {"model": "minesupports:block/wall_bracket", "y": 90}, "facing=east": {"model": "minesupports:block/wall_bracket", "y": 180}, "facing=south": {"model": "minesupports:block/wall_bracket", "y": 270}}}

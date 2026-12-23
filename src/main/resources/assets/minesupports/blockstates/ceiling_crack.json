@@ -1,0 +1,55 @@
+{
+  "variants": {
+    "stage=1": [
+      {
+        "model": "minesupports:block/ceiling_crack_1"
+      },
+      {
+        "model": "minesupports:block/ceiling_crack_1",
+        "y": 90
+      },
+      {
+        "model": "minesupports:block/ceiling_crack_1",
+        "y": 180
+      },
+      {
+        "model": "minesupports:block/ceiling_crack_1",
+        "y": 270
+      }
+    ],
+    "stage=2": [
+      {
+        "model": "minesupports:block/ceiling_crack_2"
+      },
+      {
+        "model": "minesupports:block/ceiling_crack_2",
+        "y": 90
+      },
+      {
+        "model": "minesupports:block/ceiling_crack_2",
+        "y": 180
+      },
+      {
+        "model": "minesupports:block/ceiling_crack_2",
+        "y": 270
+      }
+    ],
+    "stage=3": [
+      {
+        "model": "minesupports:block/ceiling_crack_3"
+      },
+      {
+        "model": "minesupports:block/ceiling_crack_3",
+        "y": 90
+      },
+      {
+        "model": "minesupports:block/ceiling_crack_3",
+        "y": 180
+      },
+      {
+        "model": "minesupports:block/ceiling_crack_3",
+        "y": 270
+      }
+    ]
+  }
+}

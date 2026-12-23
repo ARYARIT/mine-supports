@@ -1,0 +1,1 @@
+{"parent": "minecraft:block/outer_stairs", "textures": {"bottom": "minesupports:block/grate", "top": "minesupports:block/grate", "side": "minesupports:block/grate"}, "render_type": "minecraft:cutout"}

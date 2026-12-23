@@ -1,0 +1,7 @@
+{
+  "parent": "minesupports:block/support_arm",
+  "textures": {
+    "side": "minecraft:block/stripped_jungle_log",
+    "end": "minecraft:block/stripped_jungle_log_top"
+  }
+}
